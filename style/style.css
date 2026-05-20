@@ -1,0 +1,56 @@
+body{
+    background-color: rgba(122, 167, 7, 0.18);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/*makup class container*/
+.container{
+    background-color: blue;
+    width: 45%;
+    margin-left: 35%;
+    height: 450px;
+    border-radius: 70px;
+    box-shadow: 0 0 10px 0 red;
+}
+h1{
+  margin-left: 20%;
+}
+/*make up*/
+form{
+    padding: 16px;
+}
+h1{
+    text-align: center;
+    color: black;
+}
+label{
+    font-weight: bold;
+}
+input{
+    display: flex;
+    flex-direction: column;
+    width: 87%;
+    height: 36px;
+    border: 1px solid gold;
+}
+.checkbox input{
+    display: flex;
+    width: 15px;
+    height: 15px;
+}
+button{
+    width: 90%;
+    height: 36px;background-color: lime;
+    color: rgb(1, 31, 1);
+    border: none;
+    border-radius: 20px;
+
+}
+p{
+ text-align: center;
+}
+img{
+    width: 150px;
+    height: 150px;
+    margin-left: 36%;
+}
+   
